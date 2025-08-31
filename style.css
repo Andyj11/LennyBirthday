@@ -1026,3 +1026,7 @@ body {
     color: white;
     z-index: 10000000000000000;
 }
+
+.no-click {
+    pointer-events: none;
+}
